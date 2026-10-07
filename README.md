@@ -6,6 +6,7 @@ I write about what I'm learning at [marvinaziz.de](https://marvinaziz.de) — cu
 
 **What I'm working on**
 - 🏗️ Growth experiments at Lindy
+- 🎬 [Takes](https://gettakes.app): a free Mac app for talking-head videos, with a [teleprompter](https://gettakes.app/teleprompter), AI edits and post drafts ([code](https://github.com/marvtub/takes-public))
 - 🧪 Side projects: a few SaaS bets I'm validating in public
 - ✍️ Writing on [marvinaziz.de/blog](https://marvinaziz.de/blog) — recent: [The Four Layers of Agentic Engineering](https://marvinaziz.de/blog/four-layers-of-agentic-engineering)
 - 📡 What I'm into right now → [marvinaziz.de/into](https://marvinaziz.de/into)
