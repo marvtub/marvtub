@@ -1,6 +1,6 @@
 ### Marvin Aziz
 
-Growth Engineer at [Lindy](https://lindy.ai). Building agentic systems with code and experiments.
+Product Engineer at [Lindy](https://lindy.ai). Building agentic systems with code and experiments.
 
 I write about what I'm learning at [marvinaziz.de](https://marvinaziz.de) — currently most into agentic engineering, growth loops, and the post-prompt era of AI.
 
@@ -16,4 +16,4 @@ TypeScript · Next.js · Claude Code · Codex · Pi Agents · Superset · Vercel
 
 ---
 
-📍 San Francisco · ✉️ marvin@lindy.ai · [X](https://x.com/marvinaziz) · [LinkedIn](https://linkedin.com/in/marvin-aziz)
+📍 Berlin · ✉️ marvin@lindy.ai · [X](https://x.com/marvinaziz) · [LinkedIn](https://linkedin.com/in/marvin-aziz)
